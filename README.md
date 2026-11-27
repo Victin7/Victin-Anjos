@@ -1,3 +1,18 @@
+<!-- topo:inicio -->
+<p align="center">
+  <img src="./.github/readme/banner.svg" alt="Victin Anjos — Minha primeira página pessoal: quem sou, o que estudo e os projetos que estou construindo." width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://victin7.github.io/Victin-Anjos/"><img src="https://img.shields.io/badge/Abrir_a_página-ff6b2c?style=for-the-badge&labelColor=120b10" alt="Abrir a página"/></a>
+  <a href="https://victin-studio.vercel.app"><img src="https://img.shields.io/badge/Victin--Studio-ff6b2c?style=for-the-badge&labelColor=120b10" alt="Victin-Studio"/></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-120b10?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-120b10?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-120b10?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+</p>
+<!-- topo:fim -->
+
 <a href="https://www.linkedin.com/in/victor-s-anjos">
   <img src="assets/banner.svg" alt="Victor Anjos — Desenvolvedor Full-Stack · React · TypeScript · Supabase" width="100%" />
 </a>
